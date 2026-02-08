@@ -1,5 +1,5 @@
 export type UserRole = 'admin' | 'cashier' | 'chef';
-export type Unit = 'шт' | 'кг';
+export type Unit = 'шт' | 'кг' | 'порция';
 
 export interface User {
   id: string;
