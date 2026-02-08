@@ -45,6 +45,7 @@ const IncomingStockPage = () => {
           <SelectContent>
             <SelectItem value="кг">кг</SelectItem>
             <SelectItem value="шт">шт</SelectItem>
+            <SelectItem value="порция">порция</SelectItem>
           </SelectContent>
         </Select>
         <Button type="submit"><PackagePlus className="w-4 h-4 mr-2" />Добавить</Button>

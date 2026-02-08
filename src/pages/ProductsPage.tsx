@@ -112,6 +112,7 @@ const ProductsPage = () => {
               <SelectContent>
                 <SelectItem value="шт">шт</SelectItem>
                 <SelectItem value="кг">кг</SelectItem>
+                <SelectItem value="порция">порция</SelectItem>
               </SelectContent>
             </Select>
           </div>
