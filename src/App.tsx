@@ -47,8 +47,8 @@ const App = () => (
               <Route element={<Layout />}>
                 <Route path="/" element={<DefaultRedirect />} />
                 <Route path="/incoming" element={<RoleGuard roles={['admin', 'chef']}><IncomingStockPage /></RoleGuard>} />
-                <Route path="/register" element={<RoleGuard roles={['admin', 'cashier']}><CashRegisterPage /></RoleGuard>} />
-                <Route path="/cart" element={<RoleGuard roles={['admin', 'cashier']}><CartPage /></RoleGuard>} />
+                <Route path="/register" element={<RoleGuard roles={['cashier']}><CashRegisterPage /></RoleGuard>} />
+                <Route path="/cart" element={<RoleGuard roles={['cashier']}><CartPage /></RoleGuard>} />
                 <Route path="/inventory" element={<RoleGuard roles={['admin', 'chef']}><InventoryPage /></RoleGuard>} />
                 <Route path="/reports" element={<RoleGuard roles={['admin']}><ReportPage /></RoleGuard>} />
                 <Route path="/products" element={<RoleGuard roles={['admin', 'cashier', 'chef']}><ProductsPage /></RoleGuard>} />

@@ -21,8 +21,8 @@ interface NavItem {
 
 const navItems: NavItem[] = [
   { title: 'Приход', path: '/incoming', icon: PackagePlus, roles: ['admin', 'chef'] },
-  { title: 'Касса', path: '/register', icon: ShoppingCart, roles: ['admin', 'cashier'] },
-  { title: 'Корзина', path: '/cart', icon: ShoppingBasket, roles: ['admin', 'cashier'] },
+  { title: 'Касса', path: '/register', icon: ShoppingCart, roles: ['cashier'] },
+  { title: 'Корзина', path: '/cart', icon: ShoppingBasket, roles: ['cashier'] },
   { title: 'Склад', path: '/inventory', icon: Warehouse, roles: ['admin', 'chef'] },
   { title: 'Отчет', path: '/reports', icon: BarChart3, roles: ['admin'] },
   { title: 'Товары', path: '/products', icon: Package, roles: ['admin', 'cashier', 'chef'] },

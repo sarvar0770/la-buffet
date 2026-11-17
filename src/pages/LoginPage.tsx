@@ -66,14 +66,6 @@ const LoginPage = () => {
                 Войти
               </Button>
             </form>
-            <div className="mt-6 p-4 rounded-lg bg-muted text-sm">
-              <p className="font-medium mb-2 text-muted-foreground">Тестовые аккаунты:</p>
-              <div className="space-y-1 text-muted-foreground">
-                <p><span className="font-medium text-foreground">admin</span> / admin — Администратор</p>
-                <p><span className="font-medium text-foreground">cashier</span> / cashier — Кассир</p>
-                <p><span className="font-medium text-foreground">chef</span> / chef — Повар</p>
-              </div>
-            </div>
           </CardContent>
         </Card>
       </div>
